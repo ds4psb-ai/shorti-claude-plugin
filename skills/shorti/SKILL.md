@@ -39,7 +39,7 @@ Use the Shorti MCP connector included with this plugin. Start by querying the co
 | Plan a code-based film for my product | `shorti_recipe` with `kind="code"` gives a recipe with the hit's timing and move, the kit, and the link to the hit's clock. Give the recipe for the person's editing workflow. When the move needs a person's skill, a real place or real food, offer to film it. |
 | Where did the phone stand? | `shorti_how_to_shoot` with `part="scene"`: pass a hit's `video_id` or post link as `url` for its published phone positions and 3D page; no analysis runs. |
 | Check my take or read feedback I sent | `shorti_check`: with `url` (their posted video) the page that checks it, or a link to upload their file; read the summary with its returned `token` after the person sends it. |
-| Read my saved feedback | `shorti_check` with `mine=true` lists their own checks, and `check_id` reads one. Claude prompts for a Shorti sign-in when needed. |
+| Read my saved feedback | `shorti_check` with `mine=true` lists their own checks, and `check_id` reads one. Follow the sign-in or Shorti Studio steps below. |
 | Every Monday (their AI's weekly schedule) | this week's one for them (`shorti_what_to_shoot` with their field as `about`); signed in and if requested, the cue to fix from their last check first (`shorti_check`). |
 | Prepare a campaign for a product | Shorti's campaigns are closed for now: it drafts and opens none. `shorti_what_to_shoot` with `about` holding the product's words answers the hits and formats nearest those words; keep its scope line. Sets for what they sell start at https://shorti.ai/en/brands (Korean: https://shorti.kr/brands). |
 
@@ -93,7 +93,9 @@ For campaign rewards and deadlines, use only the terms returned by the tools; a 
 ## Personal reads
 
 If the person asks for their own checks, call `shorti_check` with `mine=true`, or with the `check_id` of one.
-Claude opens Shorti's sign-in when needed. Once the person authorizes the connection, their checks open in this chat.
+Let the person complete Shorti sign-in when Claude prompts them, then repeat the read. If the connection is unavailable,
+send them to [Shorti Studio](https://shorti.kr/studio) to view their checks. Use [Shorti Studio in English](https://shorti.ai/en/studio)
+when answering in English.
 If they are sharing one check from Shorti instead, use the handoff `token` they chose to send.
 
 ## Whose it is

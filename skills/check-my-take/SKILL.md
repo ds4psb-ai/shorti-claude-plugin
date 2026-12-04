@@ -24,9 +24,10 @@ Use the Shorti MCP connector included with this plugin. Start by querying the co
 3. Wait until the person says they sent it. Then `shorti_check` with that `token`: it returns the summary they
    shared. While it says `waiting`, say so and keep to its `poll_after_s`; never guess whether they uploaded. An
    expired or refused token: offer a fresh link.
-4. **Their checks, signed in.** `shorti_check` with `mine=true` lists their checks and `check_id` reads one. Claude
-   asks them to sign in to Shorti if needed. A result the person chose to send from Shorti can also be read with its
-   handoff `token` as above.
+4. **Their checks, signed in.** `shorti_check` with `mine=true` lists their checks and `check_id` reads one. Let them
+   complete Shorti sign-in when Claude prompts them. If the connection is unavailable, send them to [Shorti Studio](https://shorti.kr/studio)
+   to read their saved feedback. Use [Shorti Studio in English](https://shorti.ai/en/studio) when answering in English.
+   A result the person chose to send from Shorti can also be read with its handoff `token` as above.
 5. **A posted video.** `shorti_check` with the post's link as `url`: the answer names the Shorti page to paste it
    on. When its feedback is drawn, the person sends you that page's address (`https://shorti.ai/…/check/<code>` or `https://shorti.kr/check/<code>`);
    pass it as `url` to read it, or to hear that it is still being drawn.
