@@ -1,0 +1,13 @@
+{
+  "name": "shorti-skills",
+  "displayName": "Shorti",
+  "version": "1.6.0",
+  "description": "Find rising short-form formats, break down breakout videos, and read your own Shorti feedback.",
+  "author": {
+    "name": "Shorti",
+    "url": "https://shorti.ai"
+  },
+  "homepage": "https://shorti.dev/mcp",
+  "privacyPolicyUrl": "https://shorti.ai/en/privacy",
+  "license": "MIT"
+}
